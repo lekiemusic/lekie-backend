@@ -33,7 +33,8 @@ Deno.serve(async (req) => {
       title: track.name,          // 곡 제목
       artist_name: track.artist_name,
       audio_url: track.audio,     // 음원 파일 주소
-      image_url: track.image      // 커버 이미지 주소
+      image_url: track.image,      // 커버 이미지 주소
+      duration: track.duration
     }))
 
     // 5. 데이터베이스 저장 (UPSERT)
